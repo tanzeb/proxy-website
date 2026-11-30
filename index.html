@@ -5,69 +5,101 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Proxy — Delhi High Court orders, tracked and summarised</title>
 <meta name="description" content="Proxy is a desktop app for advocates. It tracks your Delhi High Court cases, downloads every new order into the right folder, and with Proxy Pro summarises each order and keeps a Suit Proceeding Sheet.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Proxy">
+<meta property="og:title" content="Proxy — Delhi High Court orders, tracked and summarised">
+<meta property="og:description" content="Proxy is a desktop app for advocates. It tracks your Delhi High Court cases, downloads every new order into the right folder, and with Proxy Pro summarises each order and keeps a Suit Proceeding Sheet.">
+<meta property="og:url" content="https://tanzeb.github.io/proxy-website/">
+<meta property="og:image" content="https://tanzeb.github.io/proxy-website/img/app-cases.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#000000">
 <link rel="icon" href="icon.png">
+<link rel="apple-touch-icon" href="icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
+<script>document.documentElement.classList.add('js')</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Is Proxy an official Delhi High Court service?", "acceptedAnswer": {"@type": "Answer", "text": "No. Proxy is an independent tool. It is not affiliated with, endorsed by, or an official service of the Delhi High Court. It reads the court's public case status pages for the cases you add."}}, {"@type": "Question", "name": "Is Proxy free?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, for tracking any number of cases, downloading new orders and seeing your next dates. Proxy Pro adds order summaries, the Suit Proceeding Sheet and the cause list for ₹350 a month or ₹3,600 a year, after a 7&nbsp;day free trial."}}, {"@type": "Question", "name": "Do I pay anything to start the Proxy Pro trial?", "acceptedAnswer": {"@type": "Answer", "text": "No payment is taken to start the trial. It lasts 7&nbsp;days and covers up to 150 order readings. One free trial is given per mobile number."}}, {"@type": "Question", "name": "How do I pay for Proxy Pro, and how do I cancel?", "acceptedAnswer": {"@type": "Answer", "text": "You subscribe from inside the app and pay in advance, monthly or yearly, by UPI AutoPay through Razorpay. You can cancel at any time, from the app or from your UPI app. Pro stays on until the end of the period you have paid for. No refund is given for a period that has already started; see Refunds & cancellation."}}, {"@type": "Question", "name": "Where are my orders stored?", "acceptedAnswer": {"@type": "Answer", "text": "On your own computer, in the folder you choose for each case. We do not receive your files. Your notes and edits in the Suit Proceeding Sheet stay on your computer too."}}, {"@type": "Question", "name": "What is sent when Proxy Pro summarises an order?", "acceptedAnswer": {"@type": "Answer", "text": "The text of the order is sent to our server and from there to Anthropic, whose Claude AI model reads it and returns the summary. Only orders downloaded from the court's website for your tracked cases are sent. Your own documents are never sent. See the Privacy policy."}}, {"@type": "Question", "name": "Can I rely on the summaries?", "acceptedAnswer": {"@type": "Answer", "text": "They are an aid to reading the order, not a substitute for it. Summaries and the Suit Proceeding Sheet are prepared with AI and may contain errors or omissions, so always check the order itself and every date and deadline."}}, {"@type": "Question", "name": "Which computers does Proxy run on?", "acceptedAnswer": {"@type": "Answer", "text": "Macs with Apple silicon (M1, M2, M3, M4 or later), and Windows 10 and 11. Proxy updates itself from inside the app."}}, {"@type": "Question", "name": "Why does my computer warn me when I install Proxy?", "acceptedAnswer": {"@type": "Answer", "text": "Because Proxy is a new app from an independent developer. Every update is signed, and Proxy checks the signature before installing it. The Download page shows each step with pictures; you only need to do this once."}}]}</script>
 </head>
 <body>
-<header class="site-top"><div class="wrap">
-  <a class="brand" href="index.html"><img src="mark.png" alt="" width="34" height="34"><span><b>Proxy</b><small>Delhi High Court</small></span></a>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-top">
+  <a class="brand" href="index.html"><img src="mark.png" alt="" width="32" height="32"><span><b>Proxy</b><small>Delhi High Court</small></span></a>
   <nav aria-label="Main"><a href="index.html" aria-current="page">Home</a><a href="pricing.html">Pricing</a><a href="contact.html">Contact</a></nav>
   <a class="button sm" href="download.html">Download</a>
-</div></header>
+  <button class="toggle" type="button" aria-label="Menu" aria-expanded="false" aria-controls="menu"><i></i><i></i><i></i></button>
+</header>
+<nav class="menu" id="menu" aria-label="Menu" aria-hidden="true"><a href="index.html" aria-current="page">Home</a><a href="pricing.html">Pricing</a><a href="contact.html">Contact</a><a href="download.html">Download</a><hr><a href="terms.html">Terms of use</a><a href="privacy.html">Privacy policy</a><a href="refund.html">Refunds &amp; cancellation</a></nav>
+<main id="main">
 <section class="pagehead hero"><div class="wrap">
-<div>
-  <p class="eyebrow">For advocates practising before the Delhi High Court</p>
-  <h1>Every order, in the right folder, <em>the day it is uploaded.</em></h1>
-  <p class="lede">Proxy is a desktop app for Mac and Windows. Add your cases once. It checks the court's website for you, downloads each new order into that case's folder, and shows your next dates before the Court and the Joint Registrar.</p>
-  <p class="actions"><a class="button" href="download.html">Download Proxy</a><a class="button ghost" href="pricing.html">See pricing</a></p>
-  <p class="fine">Free to use for tracking and downloading orders. Proxy Pro is ₹350 a month, or ₹3,600 a year, after a 7-day free trial.</p>
-</div>
+<h1 class="heading-1">Every order <br class="lg">in the right folder <br class="lg">the day it is uploaded</h1>
+<p class="lede">Proxy is a desktop app for advocates practising before the Delhi High Court. Add your cases once. It checks the court's website, files each new order in that case's folder, and lists your next dates before the Court and the Joint Registrar.</p>
+<div class="cta"><a class="button" href="download.html">Download Proxy free</a></div>
+<ul class="proof caption-2"><li>Mac and Windows</li><li>Free for any number of cases</li><li>Reads the court's own case status pages</li></ul>
+<p class="fine">Proxy Pro is ₹350 a month or ₹3,600 a year after a 7&nbsp;day free trial.</p>
 <figure class="appshot">
   <img src="img/app-cases.jpg" width="1600" height="1031" alt="Proxy's case list: the cause list for today and the next sitting, and each case with its next hearing, last hearing, Court date and Joint Registrar date">
-  <figcaption>The Proxy app. Party names are blurred.</figcaption>
+  <figcaption class="caption-2">The Proxy app. Party names are blurred.</figcaption>
 </figure>
 </div></section>
-<main>
+<section class="sec"><div class="wrap split reveal">
+  <h2 class="heading-3">Stop checking case status by hand</h2>
+  <div class="body-7">
+    <p>New orders appear on the court's website without notice. Checking each case, downloading the order, renaming it and filing it takes time every day, and a missed order can mean a missed direction or date.</p>
+    <p>Proxy does the checking for you and keeps every order where you expect to find it.</p>
+  </div>
+</div></section>
+
 <section class="sec alt"><div class="wrap">
-<div class="grid">
-  <div><h2>Free</h2>
-    <ul>
-      <li>Track any number of Delhi High Court cases</li>
-      <li>New orders downloaded automatically, numbered and dated, into each case's folder</li>
-      <li>Next hearing, Court date and Joint Registrar date for every case, in one list</li>
-      <li>Judgments and corrigenda flagged</li>
-      <li>Share your case list with a colleague</li>
-    </ul>
+  <div class="head reveal"><h2 class="heading-3">What Proxy does for you</h2><p class="body-7">Tracking and downloading are free for any number of cases. Proxy Pro reads the orders for you.</p></div>
+  <div class="bento reveal">
+    <div><span class="tag free">Free</span><h3 class="title-1">Never miss an order</h3><p class="body-3">Each new order is downloaded, numbered and dated, into the case's own folder. Judgments and corrigenda are flagged.</p></div>
+    <div><span class="tag free">Free</span><h3 class="title-1">Every date in one list</h3><p class="body-3">Next hearing, Court date and Joint Registrar date for all your cases, in a list you can share with a colleague.</p></div>
+    <div class="pro"><span class="tag">Proxy Pro</span><h3 class="title-1">Know where you are listed</h3><p class="body-3">Every morning and evening: court, item, judge and the applications listed, today and at the next sitting.</p></div>
+    <div class="pro"><span class="tag">Proxy Pro</span><h3 class="title-1">Read orders faster</h3><p class="body-3">Each order summarised paragraph by paragraph, with every direction and the date it falls due. Summarise a whole case in one click.</p></div>
+    <div class="pro"><span class="tag">Proxy Pro</span><h3 class="title-1">Track every application</h3><p class="body-3">A Suit Proceeding Sheet of every I.A., pending and disposed, with the order that decided it one click away.</p></div>
   </div>
-  <div class="pro"><h2>Proxy Pro <span class="tag">₹350 / month · ₹3,600 / year</span></h2>
-    <ul>
-      <li><b>Order summaries.</b> Each order summarised paragraph by paragraph: every application, what the court did on it, directions with the date they fall due, and the next date</li>
-      <li><b>Suit Proceeding Sheet.</b> A table of every I.A. in the case, pending and disposed: under what provision, who filed it, the relief, reply and rejoinder dates, and the order that decided it, one click away</li>
-      <li><b>Cause list.</b> Every morning and evening: where each of your cases is listed today and at the next sitting, with court, item, judge and the applications listed</li>
-      <li>Summarise a whole case in one click</li>
-      <li>7 days free, then ₹350 a month, or ₹3,600 a year (<s>₹4,200</s>), by UPI AutoPay. Cancel any time</li>
-    </ul>
-  </div>
-</div>
+</div></section>
+
+<section class="tagline" aria-label="Proxy reads the court's website so you can read the orders"><div class="wrap">
+  <p class="heading-1" aria-hidden="true"><span><span class="w">Proxy</span> <span class="w">reads</span></span><br class="lg"> <span><span class="w">the</span> <span class="w">court's</span> <span class="w">website</span></span><br class="lg"> <span><span class="w">so</span> <span class="w">you</span> <span class="w">can</span> <span class="w">read</span></span><br class="lg"> <span><span class="w">the</span> <span class="w">orders</span></span></p>
 </div></section>
 
 <section class="sec"><div class="wrap">
-  <h2>How it works</h2>
-  <ol class="steps-list">
-    <li><b>Add a case.</b> Case type, number and year, and the folder where its orders should go.</li>
-    <li><b>Proxy checks the court's website.</b> New orders are downloaded and filed for you.</li>
-    <li><b>Open a case</b> to see its orders, next dates, summaries and Suit Proceeding Sheet.</li>
+  <div class="head reveal"><h2 class="heading-3">How it works</h2></div>
+  <ol class="steps-list reveal">
+    <li class="body-3"><b>Add a case.</b> Case type, number and year, and the folder where its orders should go.</li>
+    <li class="body-3"><b>Proxy checks the court's website.</b> New orders are downloaded and filed for you.</li>
+    <li class="body-3"><b>Open a case</b> to see its orders, next dates, summaries and Suit Proceeding Sheet.</li>
   </ol>
-  <p class="fine">Summaries and the Suit Proceeding Sheet are prepared with AI from the text of the order. They are an aid to reading the order, not a substitute for it. Always check the order itself.</p>
+  <p class="fine reveal">Summaries and the Suit Proceeding Sheet are prepared with AI from the text of the order. They are an aid to reading the order, not a substitute for it. Always check the order itself.</p>
+</div></section>
+
+<section class="sec alt"><div class="wrap">
+  <div class="head reveal"><h2 class="heading-3">Questions</h2></div>
+  <div class="faq reveal">
+<details><summary class="title-2">Is Proxy an official Delhi High Court service?</summary><div class="a body-3"><p>No. Proxy is an independent tool. It is not affiliated with, endorsed by, or an official service of the Delhi High Court. It reads the court's public case status pages for the cases you add.</p></div></details>
+<details><summary class="title-2">Is Proxy free?</summary><div class="a body-3"><p>Yes, for tracking any number of cases, downloading new orders and seeing your next dates. Proxy Pro adds order summaries, the Suit Proceeding Sheet and the cause list for ₹350 a month or ₹3,600 a year, after a 7&nbsp;day free trial.</p></div></details>
+<details><summary class="title-2">Do I pay anything to start the Proxy Pro trial?</summary><div class="a body-3"><p>No payment is taken to start the trial. It lasts 7&nbsp;days and covers up to 150 order readings. One free trial is given per mobile number.</p></div></details>
+<details><summary class="title-2">How do I pay for Proxy Pro, and how do I cancel?</summary><div class="a body-3"><p>You subscribe from inside the app and pay in advance, monthly or yearly, by UPI AutoPay through Razorpay. You can cancel at any time, from the app or from your UPI app. Pro stays on until the end of the period you have paid for. No refund is given for a period that has already started; see <a href="refund.html">Refunds &amp; cancellation</a>.</p></div></details>
+<details><summary class="title-2">Where are my orders stored?</summary><div class="a body-3"><p>On your own computer, in the folder you choose for each case. We do not receive your files. Your notes and edits in the Suit Proceeding Sheet stay on your computer too.</p></div></details>
+<details><summary class="title-2">What is sent when Proxy Pro summarises an order?</summary><div class="a body-3"><p>The text of the order is sent to our server and from there to Anthropic, whose Claude AI model reads it and returns the summary. Only orders downloaded from the court's website for your tracked cases are sent. Your own documents are never sent. See the <a href="privacy.html">Privacy policy</a>.</p></div></details>
+<details><summary class="title-2">Can I rely on the summaries?</summary><div class="a body-3"><p>They are an aid to reading the order, not a substitute for it. Summaries and the Suit Proceeding Sheet are prepared with AI and may contain errors or omissions, so always check the order itself and every date and deadline.</p></div></details>
+<details><summary class="title-2">Which computers does Proxy run on?</summary><div class="a body-3"><p>Macs with Apple silicon (M1, M2, M3, M4 or later), and Windows 10 and 11. Proxy updates itself from inside the app.</p></div></details>
+<details><summary class="title-2">Why does my computer warn me when I install Proxy?</summary><div class="a body-3"><p>Because Proxy is a new app from an independent developer. Every update is signed, and Proxy checks the signature before installing it. The <a href="download.html">Download</a> page shows each step with pictures; you only need to do this once.</p></div></details>
+  </div>
+</div></section>
+
+<section class="sec final"><div class="wrap reveal">
+  <div class="head"><h2 class="heading-3">Add your first case today</h2><p class="body-7">Free for any number of cases. Proxy Pro has a 7&nbsp;day free trial, no payment to start, cancel any time.</p></div>
+  <a class="button" href="download.html">Download Proxy free</a>
 </div></section>
 </main>
 <footer class="site-foot"><div class="wrap">
   <div class="cols">
     <div>
-      <a class="brand" href="index.html"><img src="mark.png" alt="" width="30" height="30"><span><b>Proxy</b></span></a>
+      <a class="brand" href="index.html"><img src="mark.png" alt="" width="32" height="32"><span><b>Proxy</b><small>Delhi High Court</small></span></a>
       <p>G6/15, Upper Ground Floor, Malviya Nagar, New Delhi 110017, India</p>
       
     </div>
@@ -76,5 +108,34 @@
   </div>
   <p class="legal">Proxy is an independent tool. It is not an official service of, and is not affiliated with, the Delhi High Court.</p>
 </div></footer>
+<script>
+(function () {
+  var reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var t = document.querySelector('.toggle'), m = document.getElementById('menu');
+  function setMenu(open) {
+    t.setAttribute('aria-expanded', open); m.classList.toggle('open', open);
+    m.setAttribute('aria-hidden', !open); document.body.style.overflow = open ? 'hidden' : '';
+  }
+  t.addEventListener('click', function () { setMenu(t.getAttribute('aria-expanded') !== 'true'); });
+  document.addEventListener('keydown', function (e) { if (e.key === 'Escape') setMenu(false); });
+  if ('IntersectionObserver' in window) {
+    var io = new IntersectionObserver(function (es) {
+      es.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } });
+    }, { rootMargin: '0px 0px -10% 0px' });
+    document.querySelectorAll('.reveal').forEach(function (el) { io.observe(el); });
+  } else { document.querySelectorAll('.reveal').forEach(function (el) { el.classList.add('in'); }); }
+  var words = document.querySelectorAll('.tagline .w');
+  if (words.length) {
+    if (reduce) { words.forEach(function (w) { w.classList.add('on'); }); return; }
+    var queued = false;
+    function update() {
+      queued = false; var line = innerHeight * 0.7;
+      words.forEach(function (w) { w.classList.toggle('on', w.getBoundingClientRect().top < line); });
+    }
+    addEventListener('scroll', function () { if (!queued) { queued = true; requestAnimationFrame(update); } }, { passive: true });
+    update();
+  }
+})();
+</script>
 </body>
 </html>
