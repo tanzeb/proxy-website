@@ -265,3 +265,20 @@ td { background: var(--surface); }
   .menu a, .toggle i { transition: opacity 300ms var(--ease); transform: none; }
   .button:active { transform: none; }
 }
+
+/* ---------- download page: Mac / Windows ---------- */
+.mine-tag { display: none; margin-left: var(--space-75); }
+.os-cards > .mine { border-color: var(--orange); box-shadow: inset 0 0 0 1px var(--orange); }
+.os-cards > .mine .mine-tag { display: inline-block; }
+.os-cards > .mine[data-os="win"] { order: -1; }
+[data-visitor="win"] #tab-win { order: -1; }
+#not-desktop { margin-top: var(--space-200); }
+.os-tabs { display: inline-flex; gap: var(--space-50); padding: var(--space-50); margin: var(--space-200) 0 var(--space-75);
+  border: 1px solid var(--line); border-radius: var(--radius-12); background: var(--surface); }
+.os-tabs[hidden] { display: none; }
+.os-tabs button { font: 500 14px/20px var(--font); padding: var(--space-75) var(--space-300); border: 0; border-radius: var(--radius-8);
+  background: transparent; color: var(--muted); cursor: pointer; transition: background-color 300ms var(--ease), color 300ms var(--ease); }
+.os-tabs button:hover { color: var(--ink); }
+.os-tabs button[aria-selected="true"] { background: var(--ink); color: var(--bg); }
+@media (pointer: coarse) { .os-tabs button { min-height: 44px; } }
+.os-panel > h2:first-child { margin-top: var(--space-400); }

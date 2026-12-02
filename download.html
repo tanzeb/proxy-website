@@ -34,19 +34,25 @@
 <section class="pagehead"><div class="wrap narrow">
 <h1>Download Proxy</h1>
 <p class="lede">Free to download and use for tracking cases and downloading orders. Proxy Pro can be started from inside the app, with a 7-day free trial.</p>
-<section class="grid">
-  <div><h2>Mac</h2>
+<section class="grid os-cards">
+  <div data-os="mac"><h2>Mac <span class="tag mine-tag">Your computer</span></h2>
     <p class="fine">For Macs with Apple silicon (M1, M2, M3, M4 or later). <span id="mac-size"></span></p>
     <p><a class="button" id="mac" href="https://github.com/tanzeb/proxy-releases/releases/latest">Download for Mac</a></p>
   </div>
-  <div><h2>Windows</h2>
+  <div data-os="win"><h2>Windows <span class="tag mine-tag">Your computer</span></h2>
     <p class="fine">For Windows 10 and 11. <span id="win-size"></span></p>
     <p><a class="button" id="win" href="https://github.com/tanzeb/proxy-releases/releases/latest">Download for Windows</a></p>
   </div>
 </section>
 <p class="fine" id="version"></p>
+<p class="fine" id="not-desktop" hidden>Proxy runs on a Mac or Windows computer. Open this page on your computer to download it.</p>
 </div></section>
 <div class="wrap narrow doc">
+<div class="os-tabs" role="tablist" aria-label="Installation steps for" hidden>
+  <button type="button" role="tab" id="tab-mac" aria-controls="steps-mac" aria-selected="true">Mac</button>
+  <button type="button" role="tab" id="tab-win" aria-controls="steps-win" aria-selected="false" tabindex="-1">Windows</button>
+</div>
+<section class="os-panel" id="steps-mac" role="tabpanel" aria-labelledby="tab-mac">
 <h2>Installing on a Mac</h2>
 <ol class="shots">
   <li>Open the downloaded <b>Proxy</b> file. In the window that opens, drag the Proxy icon onto <b>Applications</b>.
@@ -58,7 +64,9 @@
   <li>Click <b>Open Anyway</b> once more, then enter your Mac password or use Touch ID. Proxy opens. You only need to do this once.
     <figure><img src="img/mac-4-confirm.svg" alt="The message Open “Proxy”?, with an arrow to the Open Anyway button" width="720" height="420" loading="lazy"></figure></li>
 </ol>
+</section>
 
+<section class="os-panel" id="steps-win" role="tabpanel" aria-labelledby="tab-win">
 <h2>Installing on Windows</h2>
 <ol class="shots">
   <li>If your browser says the file “isn’t commonly downloaded”, click the <b>⋯</b> next to it, then <b>Keep</b>. If it asks again, click <b>Show more</b>, then <b>Keep anyway</b>. (This picture is Microsoft Edge; Chrome shows a similar <b>Keep</b> button.)
@@ -68,6 +76,7 @@
   <li>Click <b>Run anyway</b>. Proxy installs itself, puts a shortcut on your desktop and opens. You only need to do this once.
     <figure><img src="img/win-3-run-anyway.svg" alt="The same message showing the app name, with an arrow to the Run anyway button" width="720" height="420" loading="lazy"></figure></li>
 </ol>
+</section>
 <p class="fine">The pictures are drawings of what you will see; the exact look can differ a little with your version of macOS, Windows or your browser.</p>
 <p class="fine">These warnings appear because Proxy is a new app from an independent developer. Every update is signed, and Proxy checks the signature before installing it. After the first install, Proxy updates itself from inside the app.</p>
 
@@ -85,6 +94,46 @@ fetch('https://api.github.com/repos/tanzeb/proxy-releases/releases/latest')
     document.getElementById('version').textContent = `Version ${rel.tag_name.replace(/^v/, '')}`
   })
   .catch(() => {})
+
+// Shows the installation steps for the visitor's computer. The check runs in the browser; nothing is sent anywhere.
+;(function () {
+  const tabs = { mac: document.getElementById('tab-mac'), win: document.getElementById('tab-win') }
+  const panels = { mac: document.getElementById('steps-mac'), win: document.getElementById('steps-win') }
+  function detect() {
+    const platform = (navigator.userAgentData && navigator.userAgentData.platform) || navigator.platform || ''
+    const ua = navigator.userAgent
+    if (/android|iphone|ipad|ipod/i.test(ua) || (/mac/i.test(platform) && navigator.maxTouchPoints > 1)) return null
+    if (/win/i.test(platform) || /windows/i.test(ua)) return 'win'
+    if (/mac/i.test(platform) || /macintosh/i.test(ua)) return 'mac'
+    return null
+  }
+  function show(os, focus) {
+    for (const k of ['mac', 'win']) {
+      const on = k === os
+      tabs[k].setAttribute('aria-selected', on)
+      tabs[k].tabIndex = on ? 0 : -1
+      panels[k].hidden = !on
+    }
+    if (focus) tabs[os].focus()
+  }
+  document.querySelector('.os-tabs').hidden = false
+  const mine = detect()
+  if (mine) {
+    document.querySelector('.os-cards [data-os="' + mine + '"]').classList.add('mine')
+    document.documentElement.dataset.visitor = mine
+  } else {
+    document.getElementById('not-desktop').hidden = false
+  }
+  const fromLink = location.hash === '#windows' ? 'win' : location.hash === '#mac' ? 'mac' : null
+  show(fromLink || mine || 'mac')
+  tabs.mac.addEventListener('click', () => show('mac'))
+  tabs.win.addEventListener('click', () => show('win'))
+  document.querySelector('.os-tabs').addEventListener('keydown', (e) => {
+    if (e.key === 'ArrowRight' || e.key === 'ArrowLeft') show(tabs.mac.getAttribute('aria-selected') === 'true' ? 'win' : 'mac', true)
+  })
+  document.getElementById('mac').addEventListener('click', () => show('mac'))
+  document.getElementById('win').addEventListener('click', () => show('win'))
+})()
 </script>
 </div>
 </main>
